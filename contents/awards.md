@@ -1,3 +1,5 @@
+- [[Certificate]](https://mingxuanliu.arktisx.cn/) *2026* **First-Class Comprehensive Scholarship**, Tsinghua University<br />*Tsinghua Friends – ACROBiosystems Scholarship*
+- [[Certificate]](https://papers.miccai.org/miccai-2026/paper/2407_paper.pdf) *2026* **Shortlisted for the MICCAI Best Paper and Young Scientist Awards (Top 0.5%)**<br />*GLeVE: Graph-Guided Lesion Grounding with Proposal Verification in 3D CT*
 - [[Certificate]](https://drive.google.com/file/d/1x45g3eHJLshy6VjOar9tpdXzd8Vatlxo/view?usp=sharing) *2026* **Excellent Paper Competition Second Prize**<br />*China Biomedical Engineering Conference & Medical Innovation Summit*
 - [[Certificate]](contents/image/ibb_q37WpDdg.png) *2026* **ISMRM Educational Stipend Award**
 - [[Certificate]](contents/image/ibb_C533cPj3.png) *2026* **ISMRM Workshop Trainee Stipend Award**<br />*ISMRM Workshop on Unlocking the Potential of Prenatal MRI, Washington, DC, USA*
