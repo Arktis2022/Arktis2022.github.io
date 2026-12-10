@@ -1,0 +1,14 @@
+{
+  "name": "mingxuan-liu-homepage",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build-homepage.mjs && node scripts/package-pages.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

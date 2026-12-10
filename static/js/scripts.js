@@ -16,61 +16,77 @@ const VENUES = new Set([
     'IF', 'JBHI', 'CJE', 'ICCBD+AI', 'NeuroImage', 'BEIHAI'
 ]);
 
-window.addEventListener('DOMContentLoaded', () => {
-    initChrome();
-
-    // config.yml
-    fetch(CONTENT_DIR + 'config.yml')
-        .then(r => r.text())
-        .then(txt => {
-            const yml = jsyaml.load(txt);
-            Object.keys(yml).forEach(k => {
-                const el = document.getElementById(k);
-                if (el) el.innerHTML = yml[k];
-            });
-        })
-        .catch(e => console.log('config:', e));
-
-    marked.use({ mangle: false, headerIds: false });
-
-    const jobs = SECTIONS.map(name =>
-        fetch(CONTENT_DIR + name + '.md')
-            .then(r => r.text())
-            .then(md => {
-                const el = document.getElementById(name + '-md');
-                if (name === 'activities') {
-                    window.__activitiesRaw = md;
-                    window.dispatchEvent(new CustomEvent('activities:loaded', { detail: md }));
-                }
-                // Publications use a custom delimited format with * / # author markers
-                // that marked.js would mangle — keep the raw text and render it ourselves.
-                if (name === 'publications') {
-                    window.__pubsRaw = md;
-                    if (el) el.innerHTML = '';
-                } else if (el) {
-                    el.innerHTML = marked.parse(md);
-                }
-            })
-            .then(() => safe(() => enhance(name)))
-            .catch(e => {
-                if (name === 'activities') window.dispatchEvent(new Event('activities:error'));
-                console.log(name, e);
-            })
-    );
-
-    Promise.allSettled(jobs).then(() => {
-        // external links + local image/asset links open in a new tab
-        // (skip in-page "#" anchors like the topnav / back-to-top)
-        document.querySelectorAll('.main-body a[href]').forEach(a => {
-            const href = a.getAttribute('href') || '';
-            if (href.startsWith('#')) return;
-            a.setAttribute('target', '_blank');
-            a.setAttribute('rel', 'noopener noreferrer');
-        });
-        safe(countStats);
-        safe(initReveal);
-        if (window.MathJax && MathJax.typeset) { try { MathJax.typeset(); } catch (e) { } }
+function renderConfig(text) {
+    const settings = jsyaml.load(text);
+    Object.keys(settings).forEach(key => {
+        const el = document.getElementById(key);
+        if (el) el.innerHTML = settings[key];
     });
+}
+
+function notifyActivityMap(md) {
+    window.__activitiesRaw = md;
+    window.dispatchEvent(new CustomEvent('activities:loaded', { detail: md }));
+}
+
+// The deployment build and the unbuilt local preview use the same transforms.
+function renderSection(name, md) {
+    const el = document.getElementById(name + '-md');
+    if (!el) throw new Error('Missing homepage section: ' + name);
+    if (name === 'publications') {
+        window.__pubsRaw = md;
+        buildPublications();
+    } else {
+        el.innerHTML = marked.parse(md);
+        enhance(name);
+    }
+}
+
+function prepareContentLinks() {
+    document.querySelectorAll('.main-body a[href]').forEach(a => {
+        const href = a.getAttribute('href') || '';
+        if (href.startsWith('#')) return;
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+    });
+}
+
+async function fetchContent(file) {
+    const response = await fetch(CONTENT_DIR + file);
+    if (!response.ok) throw new Error(file + ': HTTP ' + response.status);
+    return response.text();
+}
+
+window.addEventListener('DOMContentLoaded', async () => {
+    initChrome();
+    if (document.documentElement.dataset.prerendered === 'true') {
+        // Articles, links, counts and news are already in the delivered HTML.
+        // Only the map needs its source data when a visitor opens this page.
+        bindBibButtons(document.getElementById('publications-md'));
+        buildFilters();
+        fetchContent('activities.md').then(notifyActivityMap).catch(() => {
+            window.dispatchEvent(new Event('activities:error'));
+        });
+    } else {
+        // Preserve the existing raw-repository preview (e.g. python -m http.server).
+        marked.use({ mangle: false, headerIds: false });
+        const jobs = SECTIONS.map(async name => {
+            const md = await fetchContent(name + '.md');
+            renderSection(name, md);
+            if (name === 'activities') notifyActivityMap(md);
+        });
+        jobs.push(fetchContent('config.yml').then(renderConfig));
+        const results = await Promise.allSettled(jobs);
+        results.forEach((r, i) => {
+            if (r.status !== 'rejected') return;
+            if (SECTIONS[i] === 'activities') window.dispatchEvent(new Event('activities:error'));
+            console.warn('Homepage content:', r.reason);
+        });
+        prepareContentLinks();
+        safe(countStats);
+    }
+    safe(initReveal);
+    if (window.MathJax && MathJax.typeset) safe(() => MathJax.typeset());
 });
 
 function safe(fn) { try { fn(); } catch (e) { console.log('enhance:', e); } }
@@ -78,7 +94,6 @@ function safe(fn) { try { fn(); } catch (e) { console.log('enhance:', e); } }
 function enhance(name) {
     switch (name) {
         case 'home': buildHeroLinks(); break;
-        case 'publications': buildPublications(); break;
         case 'news': buildFeed('news-md', 'para', Infinity); buildFrontRail(); break;
         case 'activities': buildFeed('activities-md', 'list', Infinity); break;
         case 'awards': buildAwards(); break;
@@ -309,7 +324,8 @@ function buildPublications() {
 
     root.innerHTML = '';
     root.appendChild(out);
-    buildFilters(groups.filter(g => !g.hidden && g.items.length));
+    bindBibButtons(root);
+    buildFilters();
     applyPubView('all');
 }
 
@@ -454,21 +470,22 @@ function pubRow(entry, cat, bibMap) {
     row.appendChild(meta);
     row.appendChild(body);
 
-    // wire bibtex toggle
-    row.querySelectorAll('.lnk-bib').forEach(btn => {
+    return row;
+}
+
+function bindBibButtons(root) {
+    root.querySelectorAll('.lnk-bib').forEach(btn => {
         btn.addEventListener('click', () => {
             const box = document.getElementById(btn.dataset.target);
             if (box) { box.hidden = !box.hidden; btn.classList.toggle('is-open', !box.hidden); }
         });
     });
-
-    return row;
 }
 
 function cap(s) { return s.replace(/\b\w/g, c => c.toUpperCase()); }
 function hashStr(s) { let h = 0; for (let i = 0; i < s.length; i++) { h = (h << 5) - h + s.charCodeAt(i); h |= 0; } return h; }
 
-function buildFilters(groups) {
+function buildFilters() {
     const box = document.getElementById('pub-filters');
     if (!box) return;
     const cats = [
