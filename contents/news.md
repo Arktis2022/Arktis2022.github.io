@@ -1,3 +1,5 @@
+**2026.12.10:** FetUSAgents was accepted for publication in [Medical Image Analysis](https://www.sciencedirect.com/journal/medical-image-analysis).
+
 **2026.11.25:** EXACT was accepted for publication in [npj Digital Medicine](https://www.nature.com/npjdigitalmed/).
 
 **2026.10.31:** Attended the [2nd National Conference on Analytical Science and Instrumentation (NCASI 2026)](https://mp.weixin.qq.com/s/IPHIEWBvms2eBqhzwZOaOA) in Wuhan, China. [Photo](contents/image/ncasi-2026-wuhan.jpg)
