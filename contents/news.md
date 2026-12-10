@@ -1,3 +1,5 @@
+**2026.12.10:** Our paper on 3D fetal brain morphometry from single thick-slice MRI stacks was accepted for publication in [Nature Biomedical Engineering](https://www.nature.com/natbiomedeng/).
+
 **2026.12.10:** FetUSAgents was accepted for publication in [Medical Image Analysis](https://www.sciencedirect.com/journal/medical-image-analysis).
 
 **2026.11.25:** EXACT was accepted for publication in [npj Digital Medicine](https://www.nature.com/npjdigitalmed/).
