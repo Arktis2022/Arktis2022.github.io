@@ -27,7 +27,7 @@
 
 - Simple Baselines for Fetal Brain Unsupervised Anomaly Detection ||| H. Yang#, M. Liu#*, Y. Hao#, X. Hu, Y. Li, J. Zhu, J. Liu, X. Bai, Y. Chen, J. Huang, Z. Li, Y. Liao, Z. Li, H. Qu, and Q. Tian* ||| IEEE International Conference on Bioinformatics and Biomedicine ||| 2026 ||| Oral
 - Residual-Offset Diffusion for Structure-Consistent Low-Dose PET Reconstruction ||| Y. Wang#, E. Bao#, Y. Chen#, S. Tang, B. Wu, G. Zhou, M. Liu, F. Qin*, L. Xiang, J. He, and Q. Tian* ||| IEEE International Conference on Bioinformatics and Biomedicine ||| 2026 ||| Oral 
-- FetAngle: Toward Generalizable Automated Fetal Brain Angle Biometry via Test-Time Adaptation ||| Y. Luo#, Y. Li#, M. Liu#, Y. Liao, K. Anmahapong, H. Yang, Y. Chen, X. Hu, H. Qu, and Q. Tian* ||| British Machine Vision Conference ||| 2026 ||| Poster ||| [Code](https://github.com/birthlab/FetAngle) ||| 
+- FetAngle: Toward Generalizable Automated Fetal Brain Angle Biometry via Test-Time Adaptation ||| Y. Luo#, Y. Li#, M. Liu#, Y. Liao, K. Anmahapong, H. Yang, Y. Chen, X. Hu, H. Qu, and Q. Tian* ||| British Machine Vision Conference ||| 2026 ||| Poster ||| [Paper](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01419.pdf) [Code](https://github.com/birthlab/FetAngle) ||| bib_fetangle
 - XSurfer: Reconstructing surface meshes of cerebral and cerebellar cortex from diverse MRI data using untrained neural networks ||| H. Li#, M. Liu#, D. Varadarajan, Z. Hu, Q. Tian*, and J. R. Polimeni ||| European Conference on Computer Vision ||| 2026 ||| Poster, ISMRM 2026 Annual Meeting Planning Committee Selection Award ||| [Paper](https://link.springer.com/chapter/10.1007/978-3-032-37092-1_27) [Code](https://github.com/birthlab/XSurfer) ||| bib_eccv2026
 - Maximizing Domain Generalization in Automated Fetal Brain Biometry ||| Y. Li#, M. Liu#, L. Chang#, H. Yang, K. Anmahapong, Z. Wang, X. Hu, Y. Hao, H. Li, Y. Chen, X. Li, F. Jia, Y. Liao, H. Qu, and Q. Tian* ||| International Conference on Medical Image Computing and Computer Assisted Intervention ||| 2026 ||| Poster, ISMRM 2026 Summa Cum Laude Merit Award ||| [Paper](https://papers.miccai.org/miccai-2026/paper/0246_paper.pdf) [Code](https://github.com/birthlab/BioTTA) ||| bib_miccai2026_lyj
 - ASTAR: Automated Induction of STAndardized Radiology Reporting Templates from Large-Scale Clinical Free-Text Corpora ||| X. Zhang#, M. Liu#, Y. Chen, J. Zhu, K. Anmahapong, Y. Huang, Y. Zhang, H. Yang, Y. Liao, G. Ning, H. Qu, and Q. Tian* ||| International Conference on Medical Image Computing and Computer Assisted Intervention ||| 2026 ||| Poster ||| [Paper](https://papers.miccai.org/miccai-2026/paper/0020_paper.pdf) [Code](https://github.com/birthlab/ASTAR) ||| bib_miccai2026_zxf
@@ -476,6 +476,16 @@ url={https://proceedings.mlr.press/v301/bai26a.html}
   PDF = {https://hal.science/hal-05039904v1/file/1_FetalCSR_Multi_input_Attenti.pdf},
   HAL_ID = {hal-05039904},
   HAL_VERSION = {v1},
+}
+</div>
+<div id="bib_fetangle" style="display: none; background: #f6f8fa; padding: 10px; margin: 5px 0; border-radius: 5px; font-family: monospace; font-size: 0.85em; white-space: pre-wrap; border: 1px solid #ddd; color: #333; text-align: left;">
+@inproceedings{Luo_2026_BMVC,
+author    = {Yitong Luo and Yijin Li and Mingxuan Liu and Yi Liao and Kasidit Anmahapong and Hongjia Yang and Yifei Chen and Xiaotian Hu and Haibo Qu and Qiyuan Tian},
+title     = {{FetAngle}: Toward Generalizable Automated Fetal Brain Angle Biometry via Test-Time Adaptation},
+booktitle = {37th British Machine Vision Conference 2026, {BMVC} 2026, Lancaster, UK, November 23--26, 2026},
+publisher = {BMVA},
+year      = {2026},
+url       = {https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01419.pdf}
 }
 </div>
 <div id="bib_spikeslr" style="display: none; background: #f6f8fa; padding: 10px; margin: 5px 0; border-radius: 5px; font-family: monospace; font-size: 0.85em; white-space: pre-wrap; border: 1px solid #ddd; color: #333; text-align: left;">
