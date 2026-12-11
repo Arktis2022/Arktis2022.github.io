@@ -1,3 +1,4 @@
+- *2027–2029* National Natural Science Foundation of China (NSFC) [Program for Young Students in Basic Research](https://www.nsfc.gov.cn/english/site_1/pdf/NationalNaturalScienceFundGuidetoPrograms2026.pdf#page=34) (doctoral track)
 - *2026–2028* [Young Science and Technology Scientists Sponsorship Program by CAST - Doctoral Student Special Plan](https://www.cogsci.org.cn/news/n098.shtml)
 - *2024–2026* Beijing Natural Science Foundation Undergraduate “Qiyan” Program
 - *2023–2024* National College Student Innovation and Entrepreneurship Project

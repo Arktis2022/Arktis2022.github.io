@@ -1,3 +1,5 @@
+**2026.12.11:** Awarded a 2027–2029 grant through the doctoral track of the National Natural Science Foundation of China (NSFC) [Program for Young Students in Basic Research](https://www.nsfc.gov.cn/english/site_1/pdf/NationalNaturalScienceFundGuidetoPrograms2026.pdf#page=34).
+
 **2026.12.10:** Our paper on 3D fetal brain morphometry from single thick-slice MRI stacks was accepted for publication in [Nature Biomedical Engineering](https://www.nature.com/natbiomedeng/).
 
 **2026.12.10:** FetUSAgents was accepted for publication in [Medical Image Analysis](https://www.sciencedirect.com/journal/medical-image-analysis).
