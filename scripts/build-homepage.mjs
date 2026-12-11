@@ -35,10 +35,6 @@ try {
         if (markdown[i].trim()) assert(document.getElementById(name + '-md').textContent.trim(), 'Empty ' + name);
     });
     window.prepareContentLinks();
-    // Request final counter values synchronously rather than serializing a frame
-    // of the browser's animation. Do not run scroll reveals or the activity map.
-    window.matchMedia = () => ({ matches: true });
-    window.countStats();
     document.documentElement.dataset.prerendered = 'true';
 
     // Check that all public entries appear in order and hidden groups stay out.
@@ -55,9 +51,6 @@ try {
     assert(!document.querySelector('.pub-row[data-cat="review"]'), 'A hidden review group was rendered');
     assert(document.title.trim(), 'Missing page title');
     assert.equal(document.querySelector('link[rel="canonical"]')?.href, canonical, 'CNAME and canonical URL disagree');
-    for (const id of ['stat-pubs', 'stat-first', 'stat-awards', 'stat-talks']) {
-        assert(/^\d+\+?$/.test(document.getElementById(id).textContent), 'Invalid count: ' + id);
-    }
 
     // _site is an ignored, disposable build directory. Resolve it from this
     // script's location so invoking npm from another directory remains safe.

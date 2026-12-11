@@ -300,36 +300,6 @@ kbd {
     content: "";
 }
 
-/* ---------- Metrics: OpenReview stats page (big crimson numbers) ---------- */
-.metrics {
-    margin: 14px 0 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 32px;
-}
-
-.metric {
-    padding: 0;
-}
-
-.metric-num {
-    font-family: var(--font-sans);
-    font-weight: 700;
-    font-size: 1.75rem;
-    color: var(--or-red);
-}
-
-.metric-num .plus {
-    color: var(--or-red);
-}
-
-.metric-cap {
-    display: inline;
-    margin-left: 6px;
-    font-size: 0.75rem;
-    color: var(--or-gray);
-}
-
 /* ---------- Sections ---------- */
 .section {
     padding: 26px 0;

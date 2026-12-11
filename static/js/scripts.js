@@ -83,7 +83,6 @@ window.addEventListener('DOMContentLoaded', async () => {
             console.warn('Homepage content:', r.reason);
         });
         prepareContentLinks();
-        safe(countStats);
     }
     safe(initReveal);
     if (window.MathJax && MathJax.typeset) safe(() => MathJax.typeset());
@@ -725,42 +724,6 @@ function buildBooks() {
     root.appendChild(box);
 }
 
-/* ---------------- Stats ---------------- */
-function countStats() {
-    const rows = Array.from(document.querySelectorAll('.pub-row'))
-        .filter(r => r.dataset.cat !== 'review' && r.dataset.cat !== 'patent');
-    const pubs = rows.length;
-    const first = rows.filter(r => r.dataset.first === '1').length;
-    const awards = document.querySelectorAll('#awards-md .award-row').length;
-    const talks = document.querySelectorAll('#talks-md .talk-row').length;
-    animateNum('stat-pubs', pubs, true);
-    animateNum('stat-first', first, true);
-    animateNum('stat-awards', awards, true);
-    animateNum('stat-talks', talks, false);
-}
-
-function animateNum(id, target, plus) {
-    const el = document.getElementById(id);
-    if (!el) return;
-    const suffix = plus && target > 0 ? '<span class="plus">+</span>' : '';
-    if (!target) { el.textContent = '0'; return; }
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.innerHTML = target + suffix; return; }
-    const run = () => {
-        const dur = 1200, t0 = performance.now();
-        const tick = now => {
-            const p = Math.min(1, (now - t0) / dur);
-            const v = Math.round((1 - Math.pow(1 - p, 3)) * target);
-            el.innerHTML = v + (p >= 1 ? suffix : '');
-            if (p < 1) requestAnimationFrame(tick);
-        };
-        requestAnimationFrame(tick);
-    };
-    if ('IntersectionObserver' in window) {
-        const io = new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { run(); o.disconnect(); } }), { threshold: .4 });
-        io.observe(el);
-    } else run();
-}
-
 /* ---------------- Reveal ---------------- */
 function initReveal() {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -768,5 +731,5 @@ function initReveal() {
     const io = new IntersectionObserver((es, o) => es.forEach(e => {
         if (e.isIntersecting) { e.target.classList.add('in'); o.unobserve(e.target); }
     }), { threshold: .06, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.section, .metrics').forEach(el => { el.classList.add('reveal'); io.observe(el); });
+    document.querySelectorAll('.section').forEach(el => { el.classList.add('reveal'); io.observe(el); });
 }
