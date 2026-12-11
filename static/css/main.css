@@ -277,7 +277,6 @@ kbd {
     margin: 12px 0 0;
     padding: 8px 0;
     border-top: 1px solid var(--or-line-lt);
-    border-bottom: 1px solid var(--or-line-lt);
     font-size: 0.875rem;
 }
 
