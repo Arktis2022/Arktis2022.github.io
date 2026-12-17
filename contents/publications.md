@@ -25,6 +25,7 @@
 
 #### CONFERENCE PAPERS  <!--SHOW-->
 
+- DeepQuest: From Knowledge Gaps to Scientific Discovery in Alzheimer's Disease ||| C. Jiang#, Y. Chen#*, B. Wu, F. Mao, W. Chen, E. Bao, M. Liu, F. Qin*, and Q. Tian* ||| International Conference on Learning Representations ||| 2027 ||| Accept |||  |||
 - Simple Baselines for Fetal Brain Unsupervised Anomaly Detection ||| H. Yang#, M. Liu#*, Y. Hao#, X. Hu, Y. Li, J. Zhu, J. Liu, X. Bai, Y. Chen, J. Huang, Z. Li, Y. Liao, Z. Li, H. Qu, and Q. Tian* ||| IEEE International Conference on Bioinformatics and Biomedicine ||| 2026 ||| Oral
 - Residual-Offset Diffusion for Structure-Consistent Low-Dose PET Reconstruction ||| Y. Wang#, E. Bao#, Y. Chen#, S. Tang, B. Wu, G. Zhou, M. Liu, F. Qin*, L. Xiang, J. He, and Q. Tian* ||| IEEE International Conference on Bioinformatics and Biomedicine ||| 2026 ||| Oral 
 - FetAngle: Toward Generalizable Automated Fetal Brain Angle Biometry via Test-Time Adaptation ||| Y. Luo#, Y. Li#, M. Liu#, Y. Liao, K. Anmahapong, H. Yang, Y. Chen, X. Hu, H. Qu, and Q. Tian* ||| British Machine Vision Conference ||| 2026 ||| Poster ||| [Paper](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/01419.pdf) [Code](https://github.com/birthlab/FetAngle) ||| bib_fetangle
