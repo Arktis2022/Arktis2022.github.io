@@ -1,5 +1,6 @@
 
 #### JOURNAL PAPERS  <!--SHOW-->
+- A large-scale multi-disease OCT B-scan dataset with pixel-level retinal layer annotations ||| C. Jiang#, Y. Chen#, T. Lin#, J. Dai, S. Wu, B. Wu, F. Mao, M. Liu, X. Chen, Z. Shao, Y. Wang, F. Qin*, Y. Wang*, and Q. Tian* ||| Scientific Data |||  ||| Accept |||  |||
 - Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration ||| X. Hu#, M. Liu#, J. Huang#, K. Anmahapong, Y. Chen, Y. Huang, X. Bai, Z. Li, H. Yang, Y. Hao, H. Xu, Y. Jiang, T. Tian, Y. Liao, H. Qu*, and Q. Tian* ||| Medical Image Analysis |||  ||| Accept |||  |||
 - EXACT: an explainable anomaly-aware vision foundation model for analysis of 3D chest CT ||| X. Bai#, M. Liu#*, T. Song#, Y. Chen#, H. Yang, K. Anmahapong, Z. Li, Y. Zhou, and Q. Tian* ||| npj Digital Medicine |||  ||| Accept |||  |||
 - 3D Fetal Brain Morphometry from Single Thick-Slice MRI Stacks Using Deep Learning Super-Resolution ||| H. Yang#, Y. Liao#, M. Liu, J. Zhu, H. Li, F. Jia, Z. Li, M. Zhang, J. Zheng, Z. Wang, J. Zhang, Y. Chen, Y. Li, L. Luo, J. Liu, H. Lai, X. Zhou, M. Kang, Y. Song, G. Ning, Z. Li, X. Zhang, H. Qu*, and Q. Tian* ||| Nature Biomedical Engineering |||  ||| Accept |||  |||

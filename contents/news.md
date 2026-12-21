@@ -1,3 +1,5 @@
+**2026.12.21:** Our paper on a multi-disease OCT B-scan dataset with pixel-level retinal layer annotations was accepted for publication in [Scientific Data](https://www.nature.com/sdata/).
+
 **2026.12.17:** DeepQuest was accepted by ICLR 2027.
 
 **2026.12.11:** Awarded a 2027–2029 grant through the doctoral track of the National Natural Science Foundation of China (NSFC) [Program for Young Students in Basic Research](https://www.nsfc.gov.cn/english/site_1/pdf/NationalNaturalScienceFundGuidetoPrograms2026.pdf#page=34).
