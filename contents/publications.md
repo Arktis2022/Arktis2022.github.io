@@ -1,5 +1,6 @@
 
 #### JOURNAL PAPERS  <!--SHOW-->
+- Anatomy-preserving enhancement of fetal brain MRI without clean references ||| Y. Hao#, M. Liu#, Y. Luo#, Y. Liao#, H. Yang, X. Hu, J. Zhu, K. Anmahapong, Y. Li, Z. Li, Y. Chen, N. Sun, R. Hu, M. Kang, Y. Song, H. Lai, X. Zhou, G. Ning, H. Qu*, and Q. Tian* ||| Communications Biology |||  ||| Accept |||  |||
 - A large-scale multi-disease OCT B-scan dataset with pixel-level retinal layer annotations ||| C. Jiang#, Y. Chen#, T. Lin#, J. Dai, S. Wu, B. Wu, F. Mao, M. Liu, X. Chen, Z. Shao, Y. Wang, F. Qin*, Y. Wang*, and Q. Tian* ||| Scientific Data |||  ||| Accept |||  |||
 - Tool-Augmented Fetal Ultrasound Interpretation with Multi-Agent Orchestration ||| X. Hu#, M. Liu#, J. Huang#, K. Anmahapong, Y. Chen, Y. Huang, X. Bai, Z. Li, H. Yang, Y. Hao, H. Xu, Y. Jiang, T. Tian, Y. Liao, H. Qu*, and Q. Tian* ||| Medical Image Analysis |||  ||| Accept |||  |||
 - EXACT: an explainable anomaly-aware vision foundation model for analysis of 3D chest CT ||| X. Bai#, M. Liu#*, T. Song#, Y. Chen#, H. Yang, K. Anmahapong, Z. Li, Y. Zhou, and Q. Tian* ||| npj Digital Medicine |||  ||| Accept |||  |||
@@ -22,7 +23,6 @@
 - AnyAD: Unified Any-Modality Anomaly Detection in Incomplete Multi-Sequence MRI ||| C. Wu#, Y. Chen#, Y. Du, M. Liu, J. Zong, B. Wu, J. Dong, F. Qin*, Y. Cao, and Q. Tian* ||| Neural Networks |||  ||| Major Revision |||  |||
 - A multimodal foundation model for emergency head CT interpretation ||| J. Zheng#, Y. Chen#, B. Wu#, Y. Wang#, M. Liu#, L. Li, S. Jiang, W. Chen, L. Xu, Y. Wu, C. Liu, L. Guo, Z. Li, H. Yang, F. Qin, J. Liu, H. Qu, Q. Liao, G. Zhao, K. Pan, J. Guo, L. Chen, Y. Zhou, H. Sun*, and Q. Tian* ||| Science Bulletin |||  ||| Major Revision |||  |||  
 - Annotation-free deep learning for automated detection and segmentation of fetal germinal matrix-intraventricular hemorrhage in brain MRI ||| M. Liu#, Y. Hao#, Y. Liao#, J. Zhu, H. Li, H. Yang, Y. Chen, Y. Li, K. Anmahapong, Z. Li, J. Zheng, M. Kang, Y. Song, H. Lai, X. Zhou, G. Ning, H. Qu*, and Q. Tian* ||| Medical Image Analysis |||  ||| Major Revision |||  ||| 
-- Anatomy-preserving enhancement of fetal brain MRI without clean references ||| Y. Hao#, M. Liu#, Y. Luo#, Y. Li#, H. Yang, X. Hu, J. Zhu, K. Anmahapong, Z. Li, Y. Chen, N. Sun, R. Hu, M. Kang, Y. Song, H. Lai, X. Zhou, G. Ning, Y. Liao, H. Qu*, and Q. Tian* ||| Communications Biology |||  ||| Major Revision |||  ||| 
 
 #### CONFERENCE PAPERS  <!--SHOW-->
 
