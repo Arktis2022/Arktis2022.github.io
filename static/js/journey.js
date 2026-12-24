@@ -3,6 +3,7 @@
 (() => {
     'use strict';
     const PLACES = [
+        ['shanghai', 'Shanghai', 'China', 121.4737, 31.2304, /\bin Shanghai\b/i],
         ['wuhan', 'Wuhan', 'China', 114.3055, 30.5928, /\bin Wuhan\b/i],
         ['xian', "Xi'an", 'China', 108.9398, 34.3416, /\bin Xi['’]an\b/i],
         ['changji', 'Changji', 'China', 87.3082, 44.0112, /\bin Changji\b/i],
@@ -32,6 +33,7 @@
     const safeLink = href => /^(https?:\/\/|contents\/)/.test(href || '');
     const dateLabel = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
     const shortTitle = text => {
+        if (/Yuncheng Award/.test(text)) return 'Yuncheng Award Ceremony';
         if (/Smart Health and Intelligent Medicine/.test(text)) return 'Smart Health & Intelligent Medicine';
         if (/Graduate Academic Forum/.test(text)) return 'Graduate Academic Forum';
         if (/Beijing Radiology Quality Control Conference/.test(text)) return 'Radiology Quality Control';

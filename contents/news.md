@@ -1,3 +1,5 @@
+**2026.12.24:** Attended the [2026 Yuncheng Award (Talent AI30)](https://www.chaspark.com/#/s/YunCheng-Award?multi=zh) ceremony in Shanghai, China, co-hosted by Synced, Zhangjiang AI Innopark, and Chaspark. [Photo](contents/image/yuncheng-award-2026-shanghai.jpg)
+
 **2026.12.23:** Our paper on anatomy-preserving enhancement of fetal brain MRI without clean references was accepted for publication in [Communications Biology](https://www.nature.com/commsbio/).
 
 **2026.12.21:** Our paper on a multi-disease OCT B-scan dataset with pixel-level retinal layer annotations was accepted for publication in [Scientific Data](https://www.nature.com/sdata/).
